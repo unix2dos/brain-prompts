@@ -11,33 +11,41 @@
 3.找出双方真正的分歧，以及最可能改变结论的关键变量。
 4. 使用本机 $mattpocock-skills:grill-with-docs 询问我的想法。
 
+### 001_深度追问
+
+使用本机 $mattpocock-skills:grill-with-docs 的 skill 开始。
+
 ### a学习001_谷歌learnlm
 
 使用 $learnlm-inspired-tutor 教我。
 
-### a学习002_费曼考试
+### a学习002_主题概念学习
+
+使用 $teach-me skill 学习 {cursor} ，在当前回复中使用 Markdown 格式。
+
+### a学习003_费曼考试
 
 我刚学完 {cursor} ，想测试自己到底理解了多少。请你扮演一位严格但乐于助人的考官，通过主动回忆找出我理解的边界。从10个问题开始，一次只问一个。规则：1.问题逐渐变难：第1-3题初级，第4-6题中级，第7-8题高级，第9-10题专家级。2.一次只问一个问题，等我回答。3.每个回答之后，做四件事：给我的答案打0到10分；告诉我哪里答对了；指出确切的差距、错误或薄弱点；用简单的语言重新解释我漏掉的部分。4.如果我答得很弱，先追问一个问题，再进入下一题。5.如果我答得很好，稍微增加难度。6.最后给我：最终得分、我最强的领域、我最弱的领域、一个简短的复习计划、5个最终挑战题。不要一次给我所有答案。让这像一场真实的学习面试。
 
-### b问题讲解001_12岁男孩听懂
+### a学习004_向上抽象地图
 
-使用 $ljg-plain 解释，在当前回复中使用 Markdown 格式。
+我不熟悉上文涉及的领域。请上移一个抽象层级，使用该领域已有的术语，给出相关组成部分、主要参与者及其关系的地图。
 
-### b问题讲解002_五岁解释
+### b问题讲解000_五岁解释
 
 Explain like I'm someone who knows nothing about this topic, using a HTML artifact with big pictures and few words.
+
+### b问题讲解001_12岁
+
+用 $ljg-plain 解释这个问题。直接在当前回复用 Markdown 输出正文，不写文件，不输出修改清单。
+
+### b问题讲解002_深入讲解
+
+用 $ljg-explain 讲透这个问题。我没有相关背景，最容易卡住的关键一步慢慢讲透，其余精简；如果画图更清晰，补一张极简 Mermaid 图。
 
 ### b问题讲解003_show_me
 
 使用 $show-me 解释当前这个主题。
-
-### b问题讲解004_解释概念
-
-使用 $ljg-is skill 分析，在当前回复中使用 Markdown 格式。
-
-### b问题讲解005_寓言讲解新东西
-
-我希望你从 {cursor} 领域里选一个大概研究生水平的概念。然后我希望你通过写一个寓言的方式，间接地把这个概念完整讲出来。最好一直到快结尾时，人才会慢慢意识到这个概念究竟是什么。然后在故事之后，再补一段解释，把你刚才真正要讲的概念说清楚。
 
 ### f代码001_冲突解决
 
@@ -53,7 +61,11 @@ Explain like I'm someone who knows nothing about this topic, using a HTML artifa
 
 ### f代码004_codereview
 
-使用 $code-review skill
+使用 $code-review skill 开始。
+
+### f代码005_archify画图
+
+$archify 分析当前仓库，选择最合适的图类型，基于真实代码与配置提炼 8–12 个核心元素，突出主要路径或关键关系，并标出实际存在的外部依赖和系统边界。不要臆测，以 showcase 质量完成验证和视觉检查。
 
 ### h写作001_写作
 
@@ -67,13 +79,21 @@ Explain like I'm someone who knows nothing about this topic, using a HTML artifa
 
 用 $ian-xiaohei-illustrations 为这篇文章规划 4 张正文配图，先列出插入位置和画面内容。
 
+### z脑暴001_圆桌讨论
+
+使用 $ljg-roundtable skill ，讨论一下 {cursor}
+
+### z脑暴002_寓言讲解新东西
+
+我希望你从 {cursor} 领域里选一个大概研究生水平的概念。然后我希望你通过写一个寓言的方式，间接地把这个概念完整讲出来。最好一直到快结尾时，人才会慢慢意识到这个概念究竟是什么。然后在故事之后，再补一段解释，把你刚才真正要讲的概念说清楚。
+
 ### z通用001_下一步
 
 简要描述下之前都做了什么，结合当前进展总结一下。判断下一步是否有值得做的工作，并给出 ROI 和价值。
 
 ### z通用002_推荐运行
 
-认可，按照建议顺序推进吧，遇到问题需要停下和我一起讨论。
+认可，按照建议顺序推进吧，遇到问题和风险需要停下来和我一起讨论。
 
 ### z通用003_强力搜索
 
@@ -82,3 +102,7 @@ Explain like I'm someone who knows nothing about this topic, using a HTML artifa
 ### z通用004_waitwhat
 
 使用本机 $wait-what 的 skill ，使用中文回复。
+
+### z通用005_解读书籍
+
+使用 $book-dissect  skill  讲解  《{cursor}》。
